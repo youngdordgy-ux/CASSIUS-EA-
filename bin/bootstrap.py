@@ -7,7 +7,11 @@ from src import GlobalConfig
 
 
 def run_as_admin(command):
-    tmp_set_fn = tempfile.mktemp(prefix='hpFX_adm_cmd', suffix='.bat')
+    fd, tmp_set_fn = tempfile.mkstemp(
+    prefix='hpFX_adm_cmd',
+    suffix='.bat'
+)
+os.close(fd)
     try:
         tmp_file = open(tmp_set_fn, 'w')
     except IOError:
