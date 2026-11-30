@@ -1,0 +1,23 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Private configuration and credentials
+config/global_config.yaml
+.env
+.env.*
+
+# Generated trading research data
+*.log
+*.tmp
+*.bak
+*.BAK
+
+# Generated reports and test results
+reports/
+results/
