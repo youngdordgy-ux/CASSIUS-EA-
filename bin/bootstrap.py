@@ -45,7 +45,7 @@ def main():
         abs_templates_path = os.path.join(global_conf.global_shared_folder, 'templates')
         abs_indicators_path = os.path.join(global_conf.global_shared_folder, 'MQL4\\Indicators')
         abs_experts_path = os.path.join(global_conf.global_shared_folder, 'MQL4\\Experts')
-        abs_scripts_path = os.path.join(global_conf.global_shared_folder, 'MQL4\\Sripts')
+        abs_scripts_path = os.path.join(global_conf.global_shared_folder, 'MQL4', 'Scripts')
         abs_history_path = global_conf.global_history_folder
         abs_tester_history_path = global_conf.global_tester_history_folder
         abs_mt4_results_path = os.path.join(global_conf.global_shared_folder, 'tester', global_conf.mt4_results_folder)
